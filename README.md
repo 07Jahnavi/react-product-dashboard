@@ -1,18 +1,27 @@
-# React + Vite
+#### React Product Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a responsive React product dashboard that fetches data from a public API and displays it in a clean and user-friendly interface.
 
-Currently, two official plugins are available:
+Features:
+- Fetches product data from FakeStore API
+- Displays products in a clean card layout
+- Search functionality to filter products
+- Loading state while fetching data
+- Error handling if API fails
+- Responsive design for different screen sizes
+- Reusable React components (Navbar, ProductCard, Footer)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+ Technologies Used:
+- React (Vite)
+- JavaScript (ES6+)
+- CSS (Responsive Grid)
+- FakeStore Public API
 
-## React Compiler
+ API Used:
+https://fakestoreapi.com/products
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ How to Run Locally?
+1. Clone the repository
+2. Navigate to project folder    
+3. Install dependencies using npm install
+4. Run the project using npm run dev
